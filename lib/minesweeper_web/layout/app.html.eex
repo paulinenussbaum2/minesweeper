@@ -9,7 +9,7 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="logo" href="/">Minesweeper</a>
+      <a class="logo" href="/">Minesweeper - Deployed with Git</a>
     </header>
 
     <main class="site-main">
